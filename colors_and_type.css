@@ -1,0 +1,367 @@
+/**
+ * Fluent UI Design System — Colors & Typography Tokens
+ * Source: microsoft/fluentui (packages/react-components/react-theme, packages/fluent2-theme)
+ * Reflects @fluentui/tokens webLightTheme (v9)
+ */
+
+/* ============================================================
+   FONT FACES — Segoe UI (Windows system font; falls back on
+   other platforms to system-ui → -apple-system → Helvetica)
+   Fabric Icons MDL2 (bundled woff files)
+   ============================================================ */
+@font-face {
+  font-family: 'FabricMDL2Icons';
+  src: url('fonts/fabric-icons-a13498cf.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'FabricMDL2Icons-0';
+  src: url('fonts/fabric-icons-0-467ee27f.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'FabricMDL2Icons-1';
+  src: url('fonts/fabric-icons-1-4d521695.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'FabricMDL2Icons-2';
+  src: url('fonts/fabric-icons-2-63c99abf.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  /* ============================================================
+     FONT FAMILIES
+     ============================================================ */
+  --fui-fontFamilyBase: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --fui-fontFamilyMono: Consolas, "Courier New", Courier, monospace;
+  --fui-fontFamilyNumeric: Bahnschrift, "DIN Alternate", "Franklin Gothic Medium", "Nimbus Sans Narrow", sans-serif-condensed, sans-serif;
+  --fui-fontFamilyIcon: 'FabricMDL2Icons';
+
+  /* ============================================================
+     FONT SIZES
+     ============================================================ */
+  --fui-fontSizeBase100: 10px;
+  --fui-fontSizeBase200: 12px;
+  --fui-fontSizeBase300: 14px;
+  --fui-fontSizeBase400: 16px;
+  --fui-fontSizeBase500: 20px;
+  --fui-fontSizeBase600: 24px;
+  --fui-fontSizeHero700: 28px;
+  --fui-fontSizeHero800: 32px;
+  --fui-fontSizeHero900: 40px;
+  --fui-fontSizeHero1000: 68px;
+
+  /* ============================================================
+     LINE HEIGHTS
+     ============================================================ */
+  --fui-lineHeightBase100: 14px;
+  --fui-lineHeightBase200: 16px;
+  --fui-lineHeightBase300: 20px;
+  --fui-lineHeightBase400: 22px;
+  --fui-lineHeightBase500: 28px;
+  --fui-lineHeightBase600: 32px;
+  --fui-lineHeightHero700: 36px;
+  --fui-lineHeightHero800: 40px;
+  --fui-lineHeightHero900: 52px;
+  --fui-lineHeightHero1000: 92px;
+
+  /* ============================================================
+     FONT WEIGHTS
+     ============================================================ */
+  --fui-fontWeightRegular: 400;
+  --fui-fontWeightMedium: 500;
+  --fui-fontWeightSemibold: 600;
+  --fui-fontWeightBold: 700;
+
+  /* ============================================================
+     SEMANTIC TYPOGRAPHY STYLES (typographyStyles)
+     ============================================================ */
+  /* caption2 */
+  --fui-caption2-size: var(--fui-fontSizeBase100);
+  --fui-caption2-line-height: var(--fui-lineHeightBase100);
+  --fui-caption2-weight: var(--fui-fontWeightRegular);
+  /* caption2Strong */
+  --fui-caption2Strong-weight: var(--fui-fontWeightSemibold);
+  /* caption1 */
+  --fui-caption1-size: var(--fui-fontSizeBase200);
+  --fui-caption1-line-height: var(--fui-lineHeightBase200);
+  --fui-caption1-weight: var(--fui-fontWeightRegular);
+  /* body1 */
+  --fui-body1-size: var(--fui-fontSizeBase300);
+  --fui-body1-line-height: var(--fui-lineHeightBase300);
+  --fui-body1-weight: var(--fui-fontWeightRegular);
+  /* body1Strong */
+  --fui-body1Strong-weight: var(--fui-fontWeightSemibold);
+  /* body2 */
+  --fui-body2-size: var(--fui-fontSizeBase400);
+  --fui-body2-line-height: var(--fui-lineHeightBase400);
+  --fui-body2-weight: var(--fui-fontWeightRegular);
+  /* subtitle2 */
+  --fui-subtitle2-size: var(--fui-fontSizeBase400);
+  --fui-subtitle2-line-height: var(--fui-lineHeightBase400);
+  --fui-subtitle2-weight: var(--fui-fontWeightSemibold);
+  /* subtitle1 */
+  --fui-subtitle1-size: var(--fui-fontSizeBase500);
+  --fui-subtitle1-line-height: var(--fui-lineHeightBase500);
+  --fui-subtitle1-weight: var(--fui-fontWeightSemibold);
+  /* title3 */
+  --fui-title3-size: var(--fui-fontSizeBase600);
+  --fui-title3-line-height: var(--fui-lineHeightBase600);
+  --fui-title3-weight: var(--fui-fontWeightSemibold);
+  /* title2 */
+  --fui-title2-size: var(--fui-fontSizeHero700);
+  --fui-title2-line-height: var(--fui-lineHeightHero700);
+  --fui-title2-weight: var(--fui-fontWeightSemibold);
+  /* title1 */
+  --fui-title1-size: var(--fui-fontSizeHero800);
+  --fui-title1-line-height: var(--fui-lineHeightHero800);
+  --fui-title1-weight: var(--fui-fontWeightSemibold);
+  /* largeTitle */
+  --fui-largeTitle-size: var(--fui-fontSizeHero900);
+  --fui-largeTitle-line-height: var(--fui-lineHeightHero900);
+  --fui-largeTitle-weight: var(--fui-fontWeightSemibold);
+  /* display */
+  --fui-display-size: var(--fui-fontSizeHero1000);
+  --fui-display-line-height: var(--fui-lineHeightHero1000);
+  --fui-display-weight: var(--fui-fontWeightSemibold);
+
+  /* ============================================================
+     BRAND / PRIMARY COLORS (Fluent Blue, webLightTheme)
+     ============================================================ */
+  --fui-colorBrandBackground: #0f6cbd;
+  --fui-colorBrandBackgroundHover: #115ea3;
+  --fui-colorBrandBackgroundPressed: #0c3b5e;
+  --fui-colorBrandBackgroundSelected: #0f548c;
+  --fui-colorBrandBackground2: #cfe4fa;
+  --fui-colorBrandForeground1: #0f6cbd;
+  --fui-colorBrandForeground2: #115ea3;
+  --fui-colorBrandStroke1: #0f6cbd;
+  --fui-colorBrandStroke2: #cfe4fa;
+  --fui-colorCompoundBrandBackground: #0f6cbd;
+  --fui-colorCompoundBrandBackgroundHover: #115ea3;
+  --fui-colorCompoundBrandBackgroundPressed: #0c3b5e;
+  --fui-colorCompoundBrandStroke: #0f6cbd;
+  --fui-colorCompoundBrandStrokePressed: #0c3b5e;
+
+  /* Theme ramp */
+  --fui-themeDarker: #0c3b5e;
+  --fui-themeDark: #0f548c;
+  --fui-themeDarkAlt: #115ea3;
+  --fui-themePrimary: #0f6cbd;
+  --fui-themeSecondary: #2886de;
+  --fui-themeTertiary: #77b7f7;
+  --fui-themeLight: #b4d6fa;
+  --fui-themeLighter: #cfe4fa;
+  --fui-themeLighterAlt: #ebf3fc;
+
+  /* ============================================================
+     NEUTRAL COLORS (webLightTheme)
+     ============================================================ */
+  --fui-colorNeutralForeground1: #242424;
+  --fui-colorNeutralForeground1Hover: #242424;
+  --fui-colorNeutralForeground1Pressed: #242424;
+  --fui-colorNeutralForeground2: #424242;
+  --fui-colorNeutralForeground2Hover: #242424;
+  --fui-colorNeutralForeground2Pressed: #242424;
+  --fui-colorNeutralForeground2BrandHover: #0f6cbd;
+  --fui-colorNeutralForeground2BrandPressed: #0c3b5e;
+  --fui-colorNeutralForeground3: #616161;
+  --fui-colorNeutralForeground4: #707070;
+  --fui-colorNeutralForegroundDisabled: #bdbdbd;
+  --fui-colorNeutralForegroundOnBrand: #ffffff;
+
+  --fui-colorNeutralBackground1: #ffffff;
+  --fui-colorNeutralBackground1Hover: #f5f5f5;
+  --fui-colorNeutralBackground1Pressed: #e0e0e0;
+  --fui-colorNeutralBackground2: #fafafa;
+  --fui-colorNeutralBackground3: #f5f5f5;
+  --fui-colorNeutralBackground4: #f0f0f0;
+  --fui-colorNeutralBackground5: #ebebeb;
+  --fui-colorNeutralBackground6: #e6e6e6;
+  --fui-colorNeutralBackgroundDisabled: #f0f0f0;
+
+  --fui-colorNeutralStroke1: #d1d1d1;
+  --fui-colorNeutralStroke1Hover: #c7c7c7;
+  --fui-colorNeutralStroke1Pressed: #b3b3b3;
+  --fui-colorNeutralStroke2: #e0e0e0;
+  --fui-colorNeutralStroke3: #f0f0f0;
+  --fui-colorNeutralStrokeAccessible: #616161;
+  --fui-colorNeutralStrokeAccessibleHover: #484848;
+  --fui-colorNeutralStrokeAccessiblePressed: #2e2e2e;
+  --fui-colorNeutralStrokeDisabled: #c7c7c7;
+  --fui-colorTransparentBackground: transparent;
+  --fui-colorTransparentBackgroundHover: rgba(0,0,0,0.04);
+  --fui-colorTransparentBackgroundPressed: rgba(0,0,0,0.08);
+  --fui-colorTransparentStroke: transparent;
+  --fui-colorTransparentStrokeInteractive: rgba(0,0,0,0.06);
+  --fui-colorSubtleBackground: transparent;
+  --fui-colorSubtleBackgroundHover: #f5f5f5;
+  --fui-colorSubtleBackgroundPressed: #e0e0e0;
+  --fui-colorStrokeFocus1: #ffffff;
+  --fui-colorStrokeFocus2: #000000;
+
+  /* ============================================================
+     STATUS / SEMANTIC COLORS
+     ============================================================ */
+  --fui-colorPaletteRedForeground1: #d13438;
+  --fui-colorPaletteRedBackground1: #fde7e9;
+  --fui-colorPaletteRedBackground3: #d13438;
+  --fui-colorPaletteRedBorder2: #d13438;
+  --fui-colorPaletteGreenForeground1: #107c10;
+  --fui-colorPaletteGreenBackground1: #dff6dd;
+  --fui-colorPaletteGreenBackground3: #107c10;
+  --fui-colorPaletteYellowForeground1: #835b00;
+  --fui-colorPaletteYellowBackground1: #fff4ce;
+  --fui-colorPaletteYellowBackground3: #fde300;
+
+  /* Semantic status aliases */
+  --fui-colorStatusDangerForeground1: #d13438;
+  --fui-colorStatusDangerBackground1: #fde7e9;
+  --fui-colorStatusDangerBorderActive: #d13438;
+  --fui-colorStatusSuccessForeground1: #107c10;
+  --fui-colorStatusSuccessBackground1: #dff6dd;
+  --fui-colorStatusWarningForeground1: #835b00;
+  --fui-colorStatusWarningBackground1: #fff4ce;
+  --fui-colorStatusInfoForeground1: #0f6cbd;
+  --fui-colorStatusInfoBackground1: #cfe4fa;
+
+  /* ============================================================
+     SHARED PALETTE COLORS
+     ============================================================ */
+  --fui-red: #d13438;
+  --fui-redDark: #750b1c;
+  --fui-orange: #f7630c;
+  --fui-yellow: #fde300;
+  --fui-yellowDark: #d39300;
+  --fui-green: #107c10;
+  --fui-greenLight: #13a10e;
+  --fui-greenDark: #0b6a0b;
+  --fui-teal: #038387;
+  --fui-tealLight: #00b7c3;
+  --fui-tealDark: #006666;
+  --fui-blue: #0078d4;
+  --fui-blueLight: #3a96dd;
+  --fui-blueMid: #004e8c;
+  --fui-blueDark: #003966;
+  --fui-purple: #5c2e91;
+  --fui-purpleLight: #c6b1de;
+  --fui-purpleDark: #401b6c;
+  --fui-magenta: #bf0077;
+  --fui-magentaDark: #6b0043;
+
+  /* ============================================================
+     BORDER RADIUS
+     ============================================================ */
+  --fui-borderRadiusNone: 0;
+  --fui-borderRadiusSmall: 2px;
+  --fui-borderRadiusMedium: 4px;
+  --fui-borderRadiusLarge: 6px;
+  --fui-borderRadiusXLarge: 8px;
+  --fui-borderRadiusCircular: 10000px;
+
+  /* ============================================================
+     STROKE WIDTHS
+     ============================================================ */
+  --fui-strokeWidthThin: 1px;
+  --fui-strokeWidthThick: 2px;
+  --fui-strokeWidthThicker: 3px;
+  --fui-strokeWidthThickest: 4px;
+
+  /* ============================================================
+     HORIZONTAL SPACING
+     ============================================================ */
+  --fui-spacingHorizontalNone: 0;
+  --fui-spacingHorizontalXXS: 2px;
+  --fui-spacingHorizontalXS: 4px;
+  --fui-spacingHorizontalSNudge: 6px;
+  --fui-spacingHorizontalS: 8px;
+  --fui-spacingHorizontalMNudge: 10px;
+  --fui-spacingHorizontalM: 12px;
+  --fui-spacingHorizontalL: 16px;
+  --fui-spacingHorizontalXL: 20px;
+  --fui-spacingHorizontalXXL: 24px;
+  --fui-spacingHorizontalXXXL: 32px;
+
+  /* ============================================================
+     VERTICAL SPACING
+     ============================================================ */
+  --fui-spacingVerticalNone: 0;
+  --fui-spacingVerticalXXS: 2px;
+  --fui-spacingVerticalXS: 4px;
+  --fui-spacingVerticalSNudge: 6px;
+  --fui-spacingVerticalS: 8px;
+  --fui-spacingVerticalMNudge: 10px;
+  --fui-spacingVerticalM: 12px;
+  --fui-spacingVerticalL: 16px;
+  --fui-spacingVerticalXL: 20px;
+  --fui-spacingVerticalXXL: 24px;
+  --fui-spacingVerticalXXXL: 32px;
+
+  /* ============================================================
+     SHADOWS (webLightTheme)
+     ============================================================ */
+  --fui-shadow2: 0px 1px 2px rgba(0,0,0,0.14), 0px 0px 2px rgba(0,0,0,0.12);
+  --fui-shadow4: 0px 2px 4px rgba(0,0,0,0.14), 0px 0px 2px rgba(0,0,0,0.12);
+  --fui-shadow8: 0px 4px 8px rgba(0,0,0,0.14), 0px 0px 2px rgba(0,0,0,0.12);
+  --fui-shadow16: 0px 8px 16px rgba(0,0,0,0.14), 0px 0px 2px rgba(0,0,0,0.12);
+  --fui-shadow28: 0px 14px 28px rgba(0,0,0,0.24), 0px 0px 8px rgba(0,0,0,0.2);
+  --fui-shadow64: 0px 32px 64px rgba(0,0,0,0.24), 0px 0px 8px rgba(0,0,0,0.2);
+  --fui-shadow2Brand: 0px 1px 2px rgba(15,108,189,0.3), 0px 0px 2px rgba(15,108,189,0.25);
+  --fui-shadow4Brand: 0px 2px 4px rgba(15,108,189,0.3), 0px 0px 2px rgba(15,108,189,0.25);
+  --fui-shadow8Brand: 0px 4px 8px rgba(15,108,189,0.3), 0px 0px 2px rgba(15,108,189,0.25);
+  --fui-shadow16Brand: 0px 8px 16px rgba(15,108,189,0.3), 0px 0px 2px rgba(15,108,189,0.25);
+  --fui-shadow28Brand: 0px 14px 28px rgba(15,108,189,0.35), 0px 0px 8px rgba(15,108,189,0.3);
+  --fui-shadow64Brand: 0px 32px 64px rgba(15,108,189,0.35), 0px 0px 8px rgba(15,108,189,0.3);
+
+  /* ============================================================
+     ANIMATION / MOTION
+     ============================================================ */
+  --fui-durationUltraFast: 50ms;
+  --fui-durationFaster: 100ms;
+  --fui-durationFast: 150ms;
+  --fui-durationNormal: 200ms;
+  --fui-durationSlow: 300ms;
+  --fui-durationSlower: 400ms;
+  --fui-durationUltraSlow: 500ms;
+  --fui-curveAccelerateMax: cubic-bezier(0.9,0.1,1,0.2);
+  --fui-curveAccelerateMid: cubic-bezier(1,0,1,1);
+  --fui-curveAccelerateMin: cubic-bezier(0.8,0,0.78,1);
+  --fui-curveDecelerateMax: cubic-bezier(0.1,0.9,0.2,1);
+  --fui-curveDecelerateMid: cubic-bezier(0,0,0,1);
+  --fui-curveDecelerateMin: cubic-bezier(0.15,1,0.5,1);
+  --fui-curveEasyEaseMax: cubic-bezier(0.8,0,0.2,1);
+  --fui-curveEasyEase: cubic-bezier(0.33,0,0.67,1);
+  --fui-curveLinear: cubic-bezier(0,0,1,1);
+}
+
+/* ============================================================
+   SEMANTIC ELEMENT DEFAULTS
+   ============================================================ */
+body {
+  font-family: var(--fui-fontFamilyBase);
+  font-size: var(--fui-fontSizeBase300);
+  line-height: var(--fui-lineHeightBase300);
+  font-weight: var(--fui-fontWeightRegular);
+  color: var(--fui-colorNeutralForeground1);
+  background: var(--fui-colorNeutralBackground1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 { font-size: var(--fui-fontSizeHero800); line-height: var(--fui-lineHeightHero800); font-weight: var(--fui-fontWeightSemibold); margin: 0; }
+h2 { font-size: var(--fui-fontSizeHero700); line-height: var(--fui-lineHeightHero700); font-weight: var(--fui-fontWeightSemibold); margin: 0; }
+h3 { font-size: var(--fui-fontSizeBase600); line-height: var(--fui-lineHeightBase600); font-weight: var(--fui-fontWeightSemibold); margin: 0; }
+h4 { font-size: var(--fui-fontSizeBase500); line-height: var(--fui-lineHeightBase500); font-weight: var(--fui-fontWeightSemibold); margin: 0; }
+h5 { font-size: var(--fui-fontSizeBase400); line-height: var(--fui-lineHeightBase400); font-weight: var(--fui-fontWeightSemibold); margin: 0; }
+h6 { font-size: var(--fui-fontSizeBase300); line-height: var(--fui-lineHeightBase300); font-weight: var(--fui-fontWeightSemibold); margin: 0; }
+p  { font-size: var(--fui-fontSizeBase300); line-height: var(--fui-lineHeightBase300); font-weight: var(--fui-fontWeightRegular); margin: 0; }
+code, pre { font-family: var(--fui-fontFamilyMono); font-size: var(--fui-fontSizeBase300); }
+small { font-size: var(--fui-fontSizeBase200); line-height: var(--fui-lineHeightBase200); }
+a { color: var(--fui-colorBrandForeground1); text-decoration: none; }
+a:hover { color: var(--fui-colorBrandForeground2); text-decoration: underline; }
